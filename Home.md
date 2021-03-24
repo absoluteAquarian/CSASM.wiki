@@ -5,7 +5,7 @@ CSASM (short for **C# Assembler**) is a stack-based, assembly-inspired language 
 For more information, check out the other pages in this wiki!
 
 * [About CSASM](https://github.com/absoluteAquarian/CSASM/wiki/About-CSASM)
-* Data Types
+* [Data Types](https://github.com/absoluteAquarian/CSASM/wiki/Data-Types)
 * Instructions
 * File I/O
 * Functions
