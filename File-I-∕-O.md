@@ -14,7 +14,7 @@ Expected values are:
   * Creates a new file if it doesn't exist.  If the file already exists, an exception is thrown
   * This mode is only expected to be used for I/O handles in the writing format
 * `2` - Create
-  * Creates the file if it doesn't exist.  If the file does exist, its length is truncated to zero.  Otherwise, an exception is thrown
+  * Creates the file if it doesn't exist.  If the file does exist, its length is truncated to zero
   * This mode is only expected to be used for I/O handles in the writing format
 * `3` - Open
   * Attempts to open the file for reading or writing.  If the file doesn't exist, an exception is thrown
