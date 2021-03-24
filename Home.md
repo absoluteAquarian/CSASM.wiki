@@ -7,7 +7,7 @@ For more information, check out the other pages in this wiki!
 * [About CSASM](https://github.com/absoluteAquarian/CSASM/wiki/About-CSASM)
 * [Data Types](https://github.com/absoluteAquarian/CSASM/wiki/Data-Types)
 * Instructions
-* File I/O
+* [File I/O](https://github.com/absoluteAquarian/CSASM/wiki/File-I-%E2%88%95-O)
 * Functions
 * Registers
 * The `.csa` and `.csah` File Formats
