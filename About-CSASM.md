@@ -1,5 +1,3 @@
-# About CSASM
-
 CSASM, short for **C# Assembler**, is a stack-based language inspired by the assembler languages of old, such as Z80 and 6502 Assembler.
 
 CSASM's compiler (`csasm.exe`) and core features (`CSASM.Core.dll`) are both written in C#, hence the name.
