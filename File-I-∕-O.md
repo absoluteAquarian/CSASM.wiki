@@ -22,6 +22,7 @@ Expected values are:
   * Attempts to open the file for reading or writing.  If the file doesn't exist, a new one is created
 * `5` - Truncate
   * Attempts to open an existing file for writing.  If the file exists, its length is truncated to zero.  Otherwise, an exception is thrown
+  * This mode is only expected to be used for I/O handles in the writing format
 * `6` - Append
   * Opens a new file and seeks to the end if it exists or creates a new file if it doesn't exist
   * This mode is only expected to be used for I/O handles in the writing format
