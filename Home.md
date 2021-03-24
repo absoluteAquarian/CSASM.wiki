@@ -1,0 +1,14 @@
+Welcome to the CSASM wiki!
+
+CSASM (short for **C# Assembly**) is a stack-based, assembly-inspired language written in C#.
+
+For more information, check out the other pages in this wiki!
+
+* About CSASM
+* Data Types
+* Instructions
+* File I/O
+* Registers
+* The `.csa` and `.csah` File Formats
+* The Preprocessor
+* Tokens
