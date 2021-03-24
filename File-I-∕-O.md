@@ -19,7 +19,7 @@ Expected values are:
 * `3` - Open
   * Attempts to open the file for reading or writing.  If the file doesn't exist, an exception is thrown
 * `4` - Open or Create
-  * Attempts to open the file for reader or writing.  If the file doesn't exist, a new one is created
+  * Attempts to open the file for reading or writing.  If the file doesn't exist, a new one is created
 * `5` - Truncate
   * Attempts to open an existing file for writing.  If the file exists, its length is truncated to zero.  Otherwise, an exception is thrown
 * `6` - Append
