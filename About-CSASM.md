@@ -27,3 +27,11 @@ The `<file>` parameter must be the first argument.  The optional arguments can b
 The stack is a fixed-size collection of `object`s (see [CSASMStack.cs](https://github.com/absoluteAquarian/CSASM.Core/blob/main/CSASMStack.cs)) used during the execution of a CSASM program.
 
 The stack's size can be set using the `.stack` token.  If this token is not used, the stack defaults to a size of `1000`.
+
+## Dependencies
+
+Both the compiler and any generated executables need the `CSASM.Core.dll` file to be in the same directory.
+
+However, only the compiler needs the `dnlib.dll` file.
+
+The `Headers` folder needs to be in the same directory that the compiler is in, otherwise the `.include` preprocessor directive will fail when trying to reference standard header files (`stdlib.csah`, `stdio.csah`, etc.).
