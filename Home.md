@@ -8,6 +8,7 @@ For more information, check out the other pages in this wiki!
 * Data Types
 * Instructions
 * File I/O
+* Functions
 * Registers
 * The `.csa` and `.csah` File Formats
 * The Preprocessor
