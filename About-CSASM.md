@@ -9,7 +9,7 @@ The compiler is run by running the `csasm.exe` file.  The compiler's arguments a
 csasm.exe <file> [-out:<out file>] [-report]
 ```
 * `<file>` is the file that is being compiled.  Either the file name itself or a path leading up to and including the file can be used.
-  * The path to the file cannot be rooted (meaning it starts with a drive indicator like `C:\\` or `D:\\`)
+  * The path to the file cannot be rooted (starts with a drive indicator like `C:\\` or `D:\\`)
   * Examples:
     * `csasm.exe myFile.csa`
     * `csasm.exe ..\myOtherFile.csa`
