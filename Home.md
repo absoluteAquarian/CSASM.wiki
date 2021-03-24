@@ -1,6 +1,6 @@
 Welcome to the CSASM wiki!
 
-CSASM (short for **C# Assembler**) is a stack-based, assembly-inspired language written in C#.
+CSASM (short for **C# Assembler**) is a stack-based, assembler-inspired language written in C#.
 
 For more information, check out the other pages in this wiki!
 
