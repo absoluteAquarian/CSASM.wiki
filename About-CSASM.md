@@ -1,0 +1,31 @@
+# About CSASM
+
+CSASM, short for **C# Assembler**, is a stack-based language inspired by the assembler languages of old, such as Z80 and 6502 Assembler.
+
+CSASM's compiler (`csasm.exe`) and core features (`CSASM.Core.dll`) are both written in C#, hence the name.
+
+## The Compiler
+
+The compiler is run by running the `csasm.exe` file.  The compiler's arguments are specified below:
+```
+csasm.exe <file> [-out:<out file>] [-report]
+```
+* `<file>` is the file that is being compiled.  Either the file name itself or a path leading up to and including the file can be used.
+  * Examples:
+    * `csasm.exe myFile.csa`
+    * `csasm.exe ..\myOtherFile.csa`
+* `-out:` is an optional parameter which specifies what the resulting executable is called and where it is located (`<out file>`).  The output file must have the `.exe` extension
+  * Examples:
+    * `csasm.exe myFile.csa -out:MyExe.exe`
+    * `csasm.exe myFile.csa -out:..\MyExe.exe`
+    * `csasm.exe myFile.csa "-out:My Folder\MyExe.exe"`
+  * If this parameter is not used, the executable's name will default to what's after the `.asm_name` token in the source file.  If said token is not in the source file, the executable's name will default to `csasm_prog`
+* `-report` is an optional parameter which, when used, causes the compiler to report the compilation process to the console
+
+The `<file>` parameter must be the first argument.  The optional arguments can be in any order.
+
+## The Stack
+
+The stack is a fixed-size collection of `object`s (see [CSASMStack.cs](https://github.com/absoluteAquarian/CSASM.Core/blob/main/CSASMStack.cs)) used during the execution of a CSASM program.
+
+The stack's size can be set using the `.stack` token.  If this token is not used, the stack defaults to a size of `1000`.
