@@ -3,11 +3,11 @@ The preprocessor in CSASM works very similar to C's preprocessor, though it is s
 # #endif
 Used to mark the end of a preprocessor statement's block.
 
-# #define <name> [body]
+# #define \<name\> [body]
 Creates a define constant named `<name>` with an optional body.  
 Define constant bodies currently cannot contain spaces.
 
-# #ifdef <name>
+# #ifdef \<name\>
 Paired with `#endif`.  
 All code contained in this statement is only compiled iff (if and only if) the define constant `<name>` exists.  
 Examples:
@@ -23,7 +23,7 @@ Examples:
 #endif
 ```
 
-# #ifndef <name>
+# #ifndef \<name\>
 Paired with `#endif`.  
 All code contained in this statement is only compiled iff the define constant `<name>` does not exist.  
 Examples:
@@ -39,5 +39,5 @@ Examples:
 #endif
 ```
 
-# #undef <name>
+# #undef \<name\>
 Removes the define constant `<name>` if it exists.
