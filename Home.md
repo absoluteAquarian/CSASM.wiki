@@ -11,5 +11,5 @@ For more information, check out the other pages in this wiki!
 * Functions
 * Registers
 * The `.csa` and `.csah` File Formats
-* The Preprocessor
+* [The Preprocessor](https://github.com/absoluteAquarian/CSASM/wiki/The-Preprocessor)
 * Tokens
