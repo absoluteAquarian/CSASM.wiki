@@ -9,7 +9,7 @@ For more information, check out the other pages in this wiki!
 * Instructions
 * [File I/O](https://github.com/absoluteAquarian/CSASM/wiki/File-I-%E2%88%95-O)
 * Functions
-* Registers
+* [Registers](https://github.com/absoluteAquarian/CSASM/wiki/Registers)
 * The `.csa` and `.csah` File Formats
 * [The Preprocessor](https://github.com/absoluteAquarian/CSASM/wiki/The-Preprocessor)
 * Tokens
