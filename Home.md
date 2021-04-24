@@ -6,7 +6,7 @@ For more information, check out the other pages in this wiki!
 
 * [About CSASM](https://github.com/absoluteAquarian/CSASM/wiki/About-CSASM)
 * [Data Types](https://github.com/absoluteAquarian/CSASM/wiki/Data-Types)
-* Instructions
+* [Instructions](https://github.com/absoluteAquarian/CSASM/wiki/Instructions)
 * [File I/O](https://github.com/absoluteAquarian/CSASM/wiki/File-I-%E2%88%95-O)
 * Functions
 * [Registers](https://github.com/absoluteAquarian/CSASM/wiki/Registers)
