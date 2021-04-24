@@ -1,3 +1,5 @@
+**NOTE: This page is currently not complete.  In the meantime, view the `syntax.txt` file in the repository.**
+
 This page contains the documentation for all instructions in CSASM in alphabetical order.  
 Instructions with an operand will have the operand's type listed beside it.  
 Examples:  `bit <u8>`, `ldelem <i32|^u32>`
