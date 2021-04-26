@@ -3,7 +3,6 @@ CSASM, short for **C# Assembler**, is a stack-based language inspired by the ass
 CSASM's compiler (`csasm.exe`) and core features (`CSASM.Core.dll`) are both written in C#, hence the name.
 
 ## The Compiler
-
 The compiler is run by running the `csasm.exe` file.  The compiler's arguments are specified below:
 ```
 csasm.exe <file> [-out:<out file>] [-report]
@@ -24,15 +23,24 @@ csasm.exe <file> [-out:<out file>] [-report]
 The `<file>` parameter must be the first argument.  The optional arguments can be in any order.
 
 ## The Stack
-
 The stack is a fixed-size collection of `object`s (see [CSASMStack.cs](https://github.com/absoluteAquarian/CSASM.Core/blob/main/CSASMStack.cs)) used during the execution of a CSASM program.
 
 The stack's size can be set using the `.stack` token.  If this token is not used, the stack defaults to a size of `1000`.
 
 ## Dependencies
-
 Both the compiler and any generated executables need the `CSASM.Core.dll` file to be in the same directory.
 
 However, only the compiler needs the `dnlib.dll` file.
 
 The `Headers` folder needs to be in the same directory that the compiler is in, otherwise the `.include` preprocessor directive will fail when trying to reference standard header files (`stdlib.csah`, `stdio.csah`, etc.).
+
+## Running Compiled CSASM Programs
+Running a CSASM program is done like any other `.exe` file, but with a few caveats:
+```
+Program.exe [args] [-verbose] [-reportstack]
+```
+`args` is the arguments passed to the function and can be accessed via the `$args` register.  If `args` is defined, then any debug flags **MUST** be after it, otherwise the program throws an exception.
+
+`-verbose` is the "Debugging Output" flag.  When used, most instructions will print what was on the stack before they were called to a `verbose.txt` file in the same directory as the executable.
+
+`-reportstack` is the "Stack Reporting" flag.  When used, any pushes or pops from the stack will be printed to the aforementioned `verbose.txt` file.
