@@ -41,3 +41,9 @@ These registers modify aspects of the console.
 
 # File I/O Registers
 These registers are explained in detail in the [File I/O page](https://github.com/absoluteAquarian/CSASM/wiki/File-I-%E2%88%95-O) on the wiki.
+
+# Miscellaneous Registers
+These registers do not fit in any of the above categories.
+
+- `$args`: An `~arr:str` representing the arguments passed to the program, excluding the defined debugging flags (`-verbose` and `-reportstack`)
+- `$as.e`: The empty arithmetic set (∅).  This register is of type `~set`.
