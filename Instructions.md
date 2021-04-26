@@ -250,7 +250,7 @@ If you only need to check if `A` is an array, pass `obj` as the `<type>`.
 Stores the value of `<var>` into `$a`, the accumulator register.
 
 ## ldelem \<u32|^\<u32\>\>
-Pops `A` (an `~arr` instance), then pushes the value at the zero-based index `u32` or `^<u32>` (indexer) index.
+Pops `A` (an `~arr` instance), then pushes the value at the zero-based index `u32` or `^<u32>` (indexer).
 
 ## len
 Pops `A` (an `~arr` or `str` instance), then pushes the length of `A`.
