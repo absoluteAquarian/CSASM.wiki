@@ -15,11 +15,46 @@ push "Hello!"
 conv ~arr:char
 ```
 
+However, if the value on the stack is a `~set` or `~range`, the type must be omitted as well, due to both of these types only mapping to `~arr:i32` values.  
+Example:
+```
+push [1..5]
+conv ~arr
+```
+
 Examples:
 * `.local args : ~arr:obj,1`
 * `io.r0 ~arr`
 
-## ^ (Index)
+## ~set
+An arithmetic set, such as `{ 1, 3, 4, 6, 10 }`.  
+Can be converted to and from an `~arr:i32` value.
+
+Example:
+```
+push {1,3,4,6,10}
+print
+```
+
+## ~range
+A range of integers, such as `[-5..20]` and `[2..7]`.  Supports having the endpoints be `^<u32>` (indexer) values.  
+Can be converted to an `~arr:i32` value, but only when the endpoints are integers.
+
+Examples:
+```
+push [-5..20]
+conv ~arr
+
+push "Hello World!"
+push [0..^4]
+substr
+
+push "Hello World!"
+push [^6..^2]
+substr
+```
+
+## ^\<u32\> (Index)
 Indexer  
 This type is for indexing into `~arr` and `str` objects indirectly
 
